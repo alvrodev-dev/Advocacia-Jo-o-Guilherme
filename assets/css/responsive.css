@@ -1,0 +1,28 @@
+@media(max-width:1150px){
+#menu{display:flex;background:none;padding:12px}
+nav{display:none}
+.open nav{display:flex;position:absolute;top:100%;left:0;width:100%;flex-direction:column;background:var(--navy);gap:24px;padding:28px;max-height:80svh;overflow:auto;flex-wrap:nowrap}
+.grid,.steps{grid-template-columns:1fr 1fr}
+.split{gap:32px;grid-template-columns:1fr 1fr}
+.portrait small{font-size:9px}
+}
+@media(max-width:760px){
+.bar{height:74px}
+.brand{font-size:19px}
+.brand img{width:45px}
+.brand small{font-size:8px}
+section{padding:66px 0}
+#inicio{min-height:max(695px,100svh);padding:105px 0 88px}
+#inicio:before{background:linear-gradient(100deg,#0b1424ef,#0b142499)}
+h1{font-size:clamp(32px,9.25vw,54px);line-height:1.17}
+.intro small{font-size:10px}
+.intro small:before{width:24px;margin-right:10px}
+.actions,.quick{flex-direction:column;align-items:stretch;gap:14px}
+.split,.grid,.steps{grid-template-columns:100%;gap:10px}
+.portrait{min-height:300px;margin-bottom:28px}
+article{padding:16px 0}
+.float{bottom:15px;right:13px;padding:12px}
+.down{bottom:62px;padding:8px}
+.badge{font-size:9px}
+.privacy h1{font-size:35px}
+}

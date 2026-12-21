@@ -1,0 +1,6 @@
+# Demonstração local em Apache 2.4
+Require local
+Options -Indexes
+<Files "config.js">
+Require all denied
+</Files>

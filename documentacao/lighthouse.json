@@ -1,0 +1,59 @@
+{
+  "data": "2026-12-20T02:48:36.822Z",
+  "versao": "13.9.1",
+  "perfil": "mobile",
+  "notas": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 66,
+    "agentic-browsing": 100
+  },
+  "indexacao": {
+    "id": "is-crawlable",
+    "title": "Page is blocked from indexing",
+    "description": "Search engines are unable to include your pages in search results if they don't have permission to crawl them. [Learn more about crawler directives](https://developer.chrome.com/docs/lighthouse/seo/is-crawlable/).",
+    "score": 0,
+    "scoreDisplayMode": "binary",
+    "warnings": [],
+    "details": {
+      "type": "table",
+      "headings": [
+        {
+          "key": "source",
+          "valueType": "code",
+          "label": "Blocking Directive Source"
+        }
+      ],
+      "items": [
+        {
+          "source": {
+            "type": "node",
+            "lhId": "2-48-META",
+            "path": "1,HTML,0,HEAD,3,META",
+            "selector": "head > meta",
+            "boundingRect": {
+              "top": 0,
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "height": 0
+            },
+            "snippet": "<meta name=\"robots\" content=\"noindex,nofollow\" />",
+            "nodeLabel": "head > meta"
+          }
+        },
+        {
+          "source": {
+            "type": "source-location",
+            "url": "http://127.0.0.1:8173/robots.txt",
+            "urlProvider": "network",
+            "line": 1,
+            "column": 0
+          }
+        }
+      ]
+    }
+  }
+}
